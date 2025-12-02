@@ -1,0 +1,6 @@
+@JewelleryAPI_HostAddress = http://localhost:5082
+
+GET {{JewelleryAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
